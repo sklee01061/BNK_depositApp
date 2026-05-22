@@ -1,0 +1,98 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# -------------------------------------------------------------------------
+# 1. 플러터 및 다트 자동 생성 파일 (빌드 결과물 및 캐시)
+# -------------------------------------------------------------------------
+# 플러터가 빌드할 때 만드는 임시 파일과 결과물들입니다. 용량이 크고 매번 바뀝니다.
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# -------------------------------------------------------------------------
+# 2. 안드로이드 및 iOS 관련 자동 생성 파일
+# -------------------------------------------------------------------------
+# 안드로이드 빌드 및 로컬 환경 파일
+android/**/.gradle
+android/local.properties
+android/flutter_webview_plugin
+
+# iOS 빌드 및 로컬 환경 파일
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# -------------------------------------------------------------------------
+# 3. 개발 툴 (IDE) 관련 설정 파일
+# -------------------------------------------------------------------------
+# 내 컴퓨터의 화면 설정이나 플러그인 정보가 들어있어 공유하면 충돌이 납니다.
+# 안드로이드 스튜디오 (Android Studio)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 비주얼 스튜디오 코드 (VS Code)
+.vscode/
+
+# 맥(Mac) 운영체제 전용 시스템 파일
+.DS_Store
+
+# -------------------------------------------------------------------------
+# 4. 보안 및 환경 변수 파일 (가장 중요 ⚠️)
+# -------------------------------------------------------------------------
+# API 키, Firebase 설정, 카카오/네이버 로그인 키, 주소 정보 등이 담기는 파일입니다.
+# 절대 깃허브에 올라가지 않도록 미리 차단합니다.
+*.env
+*.env.*
+android/key.properties
+ios/Runner/secure.plist
+
+# 웹(Web) 빌드 관련 임시 파일
+doc/api/
+
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
